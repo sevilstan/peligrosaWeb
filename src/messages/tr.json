@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "title": "Peligrosa | Hayal ötesi bağlar",
+    "description": "Peligrosa karakterleriyle Telegram'da tanış. Birini seç ve sohbete başla."
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "characters": "Karakterler",
+    "features": "Özellikler",
+    "faq": "SSS",
+    "cta": "Telegram'da Aç",
+    "menu": "Menüyü aç",
+    "close": "Menüyü kapat"
+  },
+  "hero": {
+    "cta": "Telegram'da Aç",
+    "note": "Başlamak ücretsiz. Telegram çalışan her cihazda kullanılır."
+  },
+  "slides": [
+    {
+      "title": "Peligrosa, Telegram'ının içinde.",
+      "sub": "Botu aç, karakterini seç ve konuşmaya başla. Kurulum yok."
+    },
+    {
+      "title": "Tüm grubu içeri al.",
+      "sub": "Farklı karakterler aynı sohbete katılabilir."
+    },
+    {
+      "title": "Karakterlerle tanış.",
+      "sub": "Altı karakter, her birinin kendine ait bir kişiliği var. İlk kiminle konuşacaksın?"
+    }
+  ],
+  "chat": [
+    {
+      "from": "user",
+      "text": "/start"
+    },
+    {
+      "from": "bot",
+      "text": "Selam, Peligrosa'ya hoş geldin."
+    },
+    {
+      "from": "bot",
+      "text": "Bir karakter seç, başlayalım."
+    }
+  ],
+  "groupTitle": "Grup sohbeti",
+  "group": [
+    {
+      "name": "Ayşe",
+      "text": "Peligrosa'yı denemiş olan var mı?"
+    },
+    {
+      "name": "Mert",
+      "text": "Şimdi gruba ekliyorum."
+    },
+    {
+      "name": "Peligrosa",
+      "text": "Herkese selam, ben geldim. Kimler katılıyor?",
+      "bot": true
+    }
+  ],
+  "characters": {
+    "title": "Sana uygun bağı keşfet.",
+    "sub": "Altı karakter, her birinin kendine ait bir kişiliği var.",
+    "meet": "Tanış",
+    "rolePh": "Roleplay: yakında",
+    "photoSoon": "Fotoğraf yakında",
+    "prev": "Önceki karakter",
+    "next": "Sonraki karakter",
+    "goTo": "Karaktere git"
+  },
+  "preview": {
+    "title": "Sadece cevap değil. Gerçek sohbetler.",
+    "sub": "Bir karakterle sohbet etmenin nasıl hissettirdiğine bir bakış.",
+    "label": "Önizleme",
+    "online": "Çevrimiçi",
+    "demo": "Yalnızca görsel demo, canlı bir sohbet değildir.",
+    "msgs": [
+      {
+        "from": "user",
+        "text": "Selam, orada mısın?"
+      },
+      {
+        "from": "bot",
+        "text": "Hep buradayım. Uğrayacağını umuyordum."
+      },
+      {
+        "from": "user",
+        "text": "Neler yaptığını anlat bana."
+      }
+    ],
+    "final": "Hepsini anlatırım. Nereden başlayalım?"
+  },
+  "features": {
+    "title": "Bir sohbet botundan fazlası.",
+    "sub": "Karakterler, sohbetler ve onları canlı hissettiren birkaç detay.",
+    "soon": "Yakında",
+    "items": [
+      {
+        "title": "Farklı kişilikler",
+        "text": "Her karakterin kendine özgü bir kişiliği var."
+      },
+      {
+        "title": "Süreklilik taşıyan sohbetler",
+        "text": "İlgili bağlamı hatırlayabilen sohbetler kur."
+      },
+      {
+        "title": "Grup sohbetleri",
+        "text": "Farklı karakterler aynı sohbette etkileşime girebilir."
+      },
+      {
+        "title": "Her zaman elinin altında",
+        "text": "Peligrosa'ya Telegram üzerinden ulaş."
+      },
+      {
+        "title": "Senin dilin",
+        "text": "Türkçe ve İngilizce desteği."
+      },
+      {
+        "title": "Yaşayan bir deneyim",
+        "text": "Yeni özelliklerle büyümek üzere tasarlanmış bir deneyim."
+      }
+    ]
+  },
+  "steps": {
+    "title": "Nasıl başlarım?",
+    "items": [
+      {
+        "title": "Telegram'ı aç",
+        "text": "Sayfadaki butona dokun, bot Telegram'da açılır."
+      },
+      {
+        "title": "Karakterini seç",
+        "text": "Konuşmak istediğin kişiliği seç."
+      },
+      {
+        "title": "Sohbetine başla",
+        "text": "İlk mesajını yaz, sohbet başlasın."
+      }
+    ]
+  },
+  "why": {
+    "title": "Seninle kalan bağlar için tasarlandı.",
+    "text": "Peligrosa menüler etrafında değil, karakterler etrafında kuruldu. Her birinin kendine ait bir kişiliği var ve her sohbet onları biraz daha tanımanın bir yolu.",
+    "cards": [
+      {
+        "title": "Kişilikli karakterler",
+        "text": "Aralarından seçebileceğin altı farklı karakter."
+      },
+      {
+        "title": "Roleplay, senin tarzında",
+        "text": "Karakterinle roller ve senaryolara gir."
+      },
+      {
+        "title": "Tasarım gereği nadir",
+        "text": "Denediğin diğer yapay zekâ arkadaşlara benzemez."
+      }
+    ]
+  },
+  "faq": {
+    "title": "Sorular",
+    "items": [
+      {
+        "q": "Bir şey kurmam gerekiyor mu?",
+        "a": "Hayır. Sadece Telegram yeterli. Peligrosa, zaten kullandığın uygulamanın içinde çalışır."
+      },
+      {
+        "q": "Peligrosa'ya başlamak ücretsiz mi?",
+        "a": "Evet, botu açıp ücretsiz başlayabilirsin."
+      },
+      {
+        "q": "Hangi diller destekleniyor?",
+        "a": "Türkçe ve İngilizce."
+      },
+      {
+        "q": "Sohbete nasıl başlarım?",
+        "a": "Botu Telegram'da aç, Başlat'a bas, bir karakter seç ve ilk mesajını yaz."
+      },
+      {
+        "q": "Peligrosa mobilde ve masaüstünde kullanılabilir mi?",
+        "a": "Evet. Peligrosa Telegram'ın içinde çalıştığı için Telegram'ın olduğu her yerde çalışır: telefon, tablet ve bilgisayar."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Bir sonraki bağın burada başlıyor.",
+    "text": "Telegram'ı aç, bir karakter seç ve merhaba de.",
+    "button": "Telegram'da Aç"
+  },
+  "footer": {
+    "tagline": "Hayal ötesi bağlar.",
+    "privacy": "Gizlilik Politikası",
+    "terms": "Kullanım Şartları",
+    "soon": "yakında",
+    "rights": "Tüm hakları saklıdır."
+  }
+}
