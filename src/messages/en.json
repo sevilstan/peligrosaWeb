@@ -10,11 +10,22 @@
     "faq": "FAQ",
     "cta": "Open in Telegram",
     "menu": "Open menu",
-    "close": "Close menu"
+    "close": "Close menu",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "language": "Language"
   },
   "hero": {
     "cta": "Open in Telegram",
-    "note": "Free to start. Works on every device that runs Telegram."
+    "note": "Free to start. 18+ only. Works on every device that runs Telegram.",
+    "pause": "Pause slideshow",
+    "play": "Play slideshow",
+    "badge": "18+ · Uncensored",
+    "chips": [
+      "Uncensored",
+      "18+ only",
+      "Your rules"
+    ]
   },
   "slides": [
     {
@@ -22,42 +33,34 @@
       "sub": "Open the bot, choose your character and start talking. Nothing to install."
     },
     {
-      "title": "Bring the whole group in.",
-      "sub": "Different characters can take part in the same conversation."
+      "title": "Different voices, one chat.",
+      "sub": "Several characters can take part in the same conversation."
     },
     {
       "title": "Meet the characters.",
       "sub": "Six characters, each with a personality of their own. Who will you talk to first?"
+    },
+    {
+      "title": "Six characters. Endless conversations.",
+      "sub": "Pick the one that fits your mood and say hello."
+    },
+    {
+      "title": "Uncensored. Adults only.",
+      "sub": "Peligrosa is an 18+ platform. Adult themes, no filters, your rules."
     }
   ],
   "chat": [
     {
       "from": "user",
-      "text": "/start"
+      "text": "Hey, are you there?"
     },
     {
       "from": "bot",
-      "text": "Hey, welcome to Peligrosa."
+      "text": "Always. I was hoping you'd stop by."
     },
     {
       "from": "bot",
-      "text": "Pick a character and we can begin."
-    }
-  ],
-  "groupTitle": "Group chat",
-  "group": [
-    {
-      "name": "Ayşe",
-      "text": "Has anyone tried Peligrosa?"
-    },
-    {
-      "name": "Mert",
-      "text": "Adding it to the group now."
-    },
-    {
-      "name": "Peligrosa",
-      "text": "Hi everyone, I'm here. Who's joining?",
-      "bot": true
+      "text": "How's your day going?"
     }
   ],
   "characters": {
@@ -68,7 +71,62 @@
     "photoSoon": "Photo coming soon",
     "prev": "Previous character",
     "next": "Next character",
-    "goTo": "Go to character"
+    "goTo": "Go to character",
+    "detail": {
+      "start": "Chat with {name} on Telegram",
+      "all": "All characters",
+      "others": "Other characters",
+      "meta": "Meet {name} on Peligrosa and start a conversation on Telegram.",
+      "intro": "Introduction",
+      "personality": "Personality",
+      "opening": "Sample opening message",
+      "adult": "All characters are adults (18+).",
+      "tagsLabel": "Tags",
+      "ph": "Coming soon."
+    },
+    "viewAll": "See all characters",
+    "list": {
+      "title": "Meet the characters",
+      "sub": "Browse, search and filter. Open a profile, then continue the conversation on Telegram.",
+      "searchLabel": "Search characters",
+      "searchPh": "Search by name",
+      "reset": "Clear filters",
+      "results": "{n} characters",
+      "one": "1 character",
+      "noneTitle": "No characters match",
+      "noneText": "Try removing a filter or searching a different name.",
+      "adultNote": "All characters are adults (18+).",
+      "filters": "Filters",
+      "groups": {
+        "appearance": "Appearance",
+        "category": "Adult category",
+        "personality": "Personality",
+        "age": "Age"
+      },
+      "tags": {
+        "redhead": "Redhead",
+        "blonde": "Blonde",
+        "brunette": "Brunette",
+        "curvy": "Curvy",
+        "slim": "Slim",
+        "young-adult": "Young Adult (18+)",
+        "mature": "Mature",
+        "milf": "MILF",
+        "confident": "Confident",
+        "playful": "Playful",
+        "elegant": "Elegant",
+        "shy": "Shy",
+        "romantic": "Romantic"
+      },
+      "metaDesc": "Browse the Peligrosa characters, filter by appearance and personality, and start chatting on Telegram.",
+      "ageChip": "Age {n}"
+    },
+    "new": "New",
+    "tagPage": {
+      "sub": "Characters with this tag.",
+      "empty": "No characters have this tag yet.",
+      "all": "All characters"
+    }
   },
   "preview": {
     "title": "Not just replies. Real conversations.",
@@ -115,7 +173,7 @@
       },
       {
         "title": "Your language",
-        "text": "Turkish and English support."
+        "text": "Use Peligrosa in English or Turkish."
       },
       {
         "title": "A living experience",
@@ -171,7 +229,7 @@
       },
       {
         "q": "Which languages are supported?",
-        "a": "Turkish and English."
+        "a": "English and Turkish."
       },
       {
         "q": "How do I start chatting?",
@@ -180,6 +238,10 @@
       {
         "q": "Is Peligrosa available on mobile and desktop?",
         "a": "Yes. Peligrosa runs inside Telegram, so it works wherever Telegram does: phone, tablet and desktop."
+      },
+      {
+        "q": "Is Peligrosa for adults only?",
+        "a": "Yes. Peligrosa is for people aged 18 or older, and every character is an adult."
       }
     ]
   },
@@ -193,6 +255,70 @@
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "soon": "coming soon",
-    "rights": "All rights reserved."
+    "rights": "All rights reserved.",
+    "adult": "Peligrosa is for adults (18+). All characters are adults.",
+    "cookies": "Cookie settings"
+  },
+  "pricing": {
+    "title": "Simple to start.",
+    "sub": "Begin for free. Premium details are coming soon.",
+    "soon": "Coming soon",
+    "badge": "Soon",
+    "cta": "Open in Telegram",
+    "note": "Plans and prices may change before launch."
+  },
+  "blog": {
+    "title": "Blog",
+    "sub": "Guides and updates about Peligrosa.",
+    "read": "Read more",
+    "back": "All posts",
+    "cta": "Open in Telegram",
+    "metaDesc": "Guides and updates about Peligrosa."
+  },
+  "notifs": [
+    {
+      "text": "Hey, are you free to talk?"
+    },
+    {
+      "text": "I saved you a seat."
+    },
+    {
+      "text": "Tell me everything!"
+    }
+  ],
+  "uncensored": {
+    "eyebrow": "18+ only",
+    "title": "Uncensored. Unfiltered. Yours.",
+    "text": "Peligrosa is built for adults. Conversations can go where you want them to, with no filters standing in the way.",
+    "points": [
+      {
+        "title": "Adults only",
+        "text": "Every character is an adult (18+)."
+      },
+      {
+        "title": "Uncensored conversations",
+        "text": "Adult themes are welcome."
+      },
+      {
+        "title": "You set the tone",
+        "text": "Sweet, playful or bold: it is your story."
+      }
+    ],
+    "lock": "Open Telegram to continue the conversation",
+    "cta": "Open in Telegram",
+    "adult": "You must be 18 or older to use Peligrosa."
+  },
+  "ageGate": {
+    "title": "Adults only",
+    "text": "Peligrosa contains adult themes and is only for people aged 18 or older. Are you 18 or older?",
+    "yes": "I'm 18 or older",
+    "no": "Leave",
+    "note": "By entering, you confirm you are of legal age in your country."
+  },
+  "consent": {
+    "title": "Cookies and analytics",
+    "text": "We use Google Analytics, loaded through Google Tag Manager, to understand how the site is used. It only runs if you accept. We never send personal details or chat content.",
+    "accept": "Accept",
+    "reject": "Reject"
   }
 }
